@@ -44,7 +44,7 @@ Esta es la **versión web**: se ejecuta en cualquier navegador moderno y guarda 
 
 ## 🚀 Inicio rápido
 
-```bash
+
 # 1. Clonar
 git clone https://github.com/TU_USUARIO/lgaveta-web.git
 cd lgaveta-web
@@ -219,4 +219,4 @@ MIT © L´GaVeta
 Hecho con 💚 para mipymes cubanas.
 
 #07191e · #02f5a1
-</div> ```
+</div>
