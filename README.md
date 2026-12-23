@@ -75,6 +75,7 @@ Persistencia	IndexedDB (snapshot local)
 Seguridad	PBKDF2-SHA256 (WebCrypto)
 Tests	Vitest 4
 Iconos	Lucide React
+´´´bash
 📁 Estructura
 text
 
@@ -102,7 +103,7 @@ lgaveta-web/
       ├─ indexedDbRepository.ts  # Implementación IndexedDB
       ├─ runtime.ts              # Factory (web → IndexedDB)
       ├─ format.ts               # timeLabel/dateLabel memoizados
-      └─ money.test.ts           # Tests de dominio
+      └─ money.test.ts           # Tests de dominio ´´´
 
 🔐 Seguridad
 
